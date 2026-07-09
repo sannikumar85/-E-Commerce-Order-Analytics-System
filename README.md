@@ -1,6 +1,6 @@
 # E-Commerce Order Analytics System
 
-![E-Commerce Order Analytics System](images/cover.png)
+![E-Commerce Order Analytics System](output/query_results/cover_imgae.png)
 
 **End-to-End Data Analytics Pipeline using Python, Pandas, MySQL, SQL Analytics & CLI Reporting**
 
@@ -533,9 +533,9 @@ Detect loyal customers and high-value buyer groups for targeted engagement campa
 
 **Sanni Kumar**
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/your-linkedin
-- Email: your.email@example.com
+- GitHub: https://github.com/sannikumar85
+- LinkedIn:https://www.linkedin.com/in/sanni-kumar-gupta-10792b290/
+- Email: sannikumargupta43@gmail.com
 
 ---
 
