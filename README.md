@@ -1,6 +1,6 @@
 # E-Commerce Order Analytics System
 
-![E-Commerce Order Analytics System](output/query_results/cover_imgae.png)
+![E-Commerce Order Analytics System](output/screenshort/cover_image.png)
 
 **End-to-End Data Analytics Pipeline using Python, Pandas, MySQL, SQL Analytics & CLI Reporting**
 
@@ -342,93 +342,6 @@ The following chart paths are provided as README placeholders. If you want to ke
 
 ---
 
-## Project Screenshots
-
-> The gallery below uses placeholder paths in the requested `images/` folder style.
-
-<details>
-<summary><strong>01–08: Project setup and data preparation</strong></summary>
-
-| # | Screenshot |
-|---|---|
-| 01 | ![Project Structure](images/01_project_structure.png) |
-| 02 | ![Raw Dataset Files](images/02_raw_dataset_files.png) |
-| 03 | ![Cleaned Dataset Files](images/03_cleaned_dataset_files.png) |
-| 04 | ![Data Cleaning Output](images/04_data_cleaning_output.png) |
-| 05 | ![MySQL Database Created](images/05_mysql_database_created.png) |
-| 06 | ![MySQL Tables Created](images/06_mysql_tables_created.png) |
-| 07 | ![Python MySQL Connection Success](images/07_python_mysql_connection_success.png) |
-| 08 | ![Data Loaded Successfully](images/08_data_loaded_successfully.png) |
-
-</details>
-
-<details>
-<summary><strong>09–18: SQL joins, summaries, and revenue analysis</strong></summary>
-
-| # | Screenshot |
-|---|---|
-| 09 | ![MySQL Loaded Data](images/09_mysql_loaded_data.png) |
-| 10 | ![Total Records Summary](images/10_total_records_summary.png) |
-| 11 | ![Orders by Status](images/11_orders_by_status.png) |
-| 12 | ![Top 10 Expensive Products](images/12_top_10_expensive_products.png) |
-| 13 | ![Customers by State](images/13_customers_by_state.png) |
-| 14 | ![Payment Status Summary](images/14_payment_status_summary.png) |
-| 15 | ![Customer Orders Join](images/15_customer_orders_join.png) |
-| 16 | ![Complete Order Details Join](images/16_complete_order_details_join.png) |
-| 17 | ![Returned Orders Join](images/17_returned_orders_join.png) |
-| 18 | ![Revenue by Category](images/18_revenue_by_category.png) |
-
-</details>
-
-<details>
-<summary><strong>19–28: Window functions, CTEs, segmentation, and RFM analysis</strong></summary>
-
-| # | Screenshot |
-|---|---|
-| 19 | ![Monthly Revenue Trend](images/19_monthly_revenue_trend.png) |
-| 20 | ![Top Customers by Revenue](images/20_top_customers_by_revenue.png) |
-| 21 | ![Customer Rank Window](images/21_customer_rank_window.png) |
-| 22 | ![Running Total Revenue](images/22_running_total_revenue.png) |
-| 23 | ![Dense Rank Products](images/23_dense_rank_products.png) |
-| 24 | ![CTE Top Customers](images/24_cte_top_customers.png) |
-| 25 | ![CTE Monthly Sales](images/25_cte_monthly_sales.png) |
-| 26 | ![CTE Repeat Customers](images/26_cte_repeat_customers.png) |
-| 27 | ![Customer Segments](images/27_customer_segments.png) |
-| 28 | ![RFM Analysis](images/28_rfm_analysis.png) |
-
-</details>
-
-<details>
-<summary><strong>29–35: Cohort analysis, retention, and business summary</strong></summary>
-
-| # | Screenshot |
-|---|---|
-| 29 | ![Revenue by Month](images/29_revenue_by_month.png) |
-| 30 | ![Best Selling Products](images/30_best_selling_products.png) |
-| 31 | ![Category Performance](images/31_category_performance.png) |
-| 32 | ![Customer Cohort](images/32_customer_cohort.png) |
-| 33 | ![Customer Retention](images/33_customer_retention.png) |
-| 34 | ![Repeat Purchase Rate](images/34_repeat_purchase_rate.png) |
-| 35 | ![Final Business Summary](images/35_final_business_summary.png) |
-
-</details>
-
-<details>
-<summary><strong>36–41: CLI report outputs</strong></summary>
-
-| # | Screenshot |
-|---|---|
-| 36 | ![CLI Summary Report](images/36_cli_summary_report.png) |
-| 37 | ![CLI Revenue Report](images/37_cli_revenue_report.png) |
-| 38 | ![CLI Top Customers Report](images/38_cli_top_customers_report.png) |
-| 39 | ![CLI Top Products Report](images/39_cli_top_products_report.png) |
-| 40 | ![CLI Payment Analysis](images/40_cli_payment_analysis.png) |
-| 41 | ![CLI Return Analysis](images/41_cli_return_analysis.png) |
-
-</details>
-
----
-
 ## How to Run
 
 ### 1) Clone the repository
@@ -548,3 +461,90 @@ This project is licensed under the **MIT License**.
 ## ⭐ Star the Project
 
 ⭐ If you found this project useful, please give it a star on GitHub.
+
+---
+
+## Project Screenshots
+
+The screenshot gallery below uses the real files committed in `output/screenshort/`, so the images render correctly on GitHub once the repository is pushed.
+
+<details>
+<summary><strong>01–08: Project setup and data preparation</strong></summary>
+
+| # | Screenshot |
+|---|---|
+| 01 | ![Project Structure](output/screenshort/01_project_structure.png.png) |
+| 02 | ![Raw Dataset Files](output/screenshort/02_raw_dataset_files.png.png) |
+| 03 | ![Cleaned Dataset Files](output/screenshort/03_cleaned_dataset_files.png.png) |
+| 04 | ![Data Cleaning Output](output/screenshort/04_dataset_connection.png) |
+| 05 | ![Data Loaded Successfully](output/screenshort/05_dataset_loaded.png) |
+| 06 | ![MySQL Tables Created](output/screenshort/06_mysql_tables.png.png) |
+| 07 | ![Loaded Customers Data](output/screenshort/07_loaded_customers_data.png.png) |
+| 08 | ![Total Records Summary](output/screenshort/08_total_records_summary.png.png) |
+
+</details>
+
+<details>
+<summary><strong>09–18: SQL joins, summaries, and revenue analysis</strong></summary>
+
+| # | Screenshot |
+|---|---|
+| 09 | ![Orders by Status](output/screenshort/09_orders_by_status.png.png) |
+| 10 | ![Top 10 Expensive Products](output/screenshort/10_top_10_expensive_products.png.png) |
+| 11 | ![Customers by State](output/screenshort/11_customers_by_state.png.png) |
+| 12 | ![Payment Status Summary](output/screenshort/12_payment_status_summary.png.png) |
+| 13 | ![Customer Orders Join](output/screenshort/13_customer_orders_join.png.png) |
+| 14 | ![Complete Order Details Join](output/screenshort/14_complete_order_details_join.png.png) |
+| 15 | ![Returned Orders Join](output/screenshort/15_returned_orders_join.png.png) |
+| 16 | ![Revenue by Category](output/screenshort/16_revenue_by_category.png.png) |
+| 17 | ![Monthly Revenue Trend](output/screenshort/17_monthly_revenue_trend.png.png) |
+| 18 | ![Top Customers by Revenue](output/screenshort/18_top_customers_by_revenue.png.png) |
+
+</details>
+
+<details>
+<summary><strong>19–28: Window functions, CTEs, segmentation, and RFM analysis</strong></summary>
+
+| # | Screenshot |
+|---|---|
+| 19 | ![Customer Rank Window](output/screenshort/19_customer_rank_window.png.png) |
+| 20 | ![Running Total Revenue](output/screenshort/20_running_total_revenue.png.png) |
+| 21 | ![Dense Rank Products](output/screenshort/21_dense_rank_products.png.png) |
+| 22 | ![CTE Top Customers](output/screenshort/22_cte_top_customers.png.png) |
+| 23 | ![CTE Monthly Sales](output/screenshort/23_cte_monthly_sales.png.png) |
+| 24 | ![CTE Repeat Customers](output/screenshort/24_cte_repeat_customers.png.png) |
+| 25 | ![Customer Segments](output/screenshort/25_customer_segments.png.png) |
+| 26 | ![RFM Analysis](output/screenshort/26_rfm_analysis.png.png) |
+| 27 | ![Revenue by Month](output/screenshort/27_revenue_by_month.png.png) |
+| 28 | ![Best Selling Products](output/screenshort/28_best_selling_products.png.png) |
+
+</details>
+
+<details>
+<summary><strong>29–35: Cohort analysis, retention, and business summary</strong></summary>
+
+| # | Screenshot |
+|---|---|
+| 29 | ![Category Performance](output/screenshort/29_category_performance.png.png) |
+| 30 | ![Customer Cohort](output/screenshort/30_customer_cohort.png.png) |
+| 31 | ![Customer Retention](output/screenshort/31_customer_retention.png.png) |
+| 32 | ![Repeat Purchase Rate](output/screenshort/32_repeat_purchase_rate.png.png) |
+| 33 | ![Sales Dashboard Query 1](output/screenshort/33_sales_dashboard_query1.png.png) |
+| 34 | ![Sales Dashboard Query 2](output/screenshort/34_sales_dashboard_query2.png.png) |
+| 35 | ![Final Business Summary](output/screenshort/35_final_business_summary.png.png) |
+
+</details>
+
+<details>
+<summary><strong>36–41: CLI report outputs</strong></summary>
+
+| # | Screenshot |
+|---|---|
+| 36 | ![CLI Summary Report](output/screenshort/36_cli_summary_report.png.png) |
+| 37 | ![CLI Revenue Report](output/screenshort/37_cli_revenue_report.png.png) |
+| 38 | ![CLI Top Customers Report](output/screenshort/38_cli_top_customers_report.png.png) |
+| 39 | ![CLI Top Products Report](output/screenshort/39_cli_top_products_report.png.png) |
+| 40 | ![CLI Payment Analysis](output/screenshort/40_cli_payment_analysis.png.png) |
+| 41 | ![CLI Return Analysis](output/screenshort/41_cli_return_analysis.png.png) |
+
+</details>
