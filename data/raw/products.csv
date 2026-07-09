@@ -1,0 +1,501 @@
+product_id,product_name,category,price,stock_quantity
+1,Notebook 279,Books,6059.21,362
+2,Backpack 111,Fashion,8274.25,487
+3,Storage Box 629,Home,39170.06,369
+4,LED Lamp 480,Home,6432.84,399
+5,Chair 220,Home,38593.37,15
+6,Cookware Set 378,Home,26239.33,134
+7,Aptitude Book 742,Books,3944.79,233
+8,Yoga Mat 156,Sports,25029.54,290
+9,Sneakers 261,Fashion,12829.29,52
+10,Running Shoes 840,Sports,5854.15,379
+11,Cricket Bat 145,Sports,42947.58,6
+12,T-Shirt 583,Fashion,18261.43,471
+13,Jeans 978,Fashion,1863.64,411
+14,Notebook 771,Books,21025.53,164
+15,Jacket 837,Fashion,-16063.76,422
+16,Power Bank 481,Electronics,6057.11,344
+17,Bluetooth Speaker 328,Electronics,40235.47,23
+18,Face Wash 998,Beauty,23307.2,144
+19,Wall Clock 188,Home,27698.26,4
+20,LED Lamp 398,Home,28232.96,155
+21,Aptitude Book 348,Books,23248.94,302
+22,Shampoo 850,Beauty,45031.12,389
+23,Jeans 106,Fashion,46625.64,12
+24,Kurta 454,Fashion,31832.5,355
+25,Keyboard 101,Electronics,37969.56,192
+26,Notebook 414,Books,5286.06,271
+27,Jacket 603,Fashion,48062.13,497
+28,Backpack 386,Fashion,4741.03,471
+29,Kurta 522,Fashion,35071.26,190
+30,Sunscreen 186,Beauty,29079.45,258
+31,Backpack 939,Fashion,19777.13,303
+32,Cricket Bat 545,Sports,33154.95,66
+33,Sneakers 367,Fashion,42559.59,474
+34,Sunscreen 951,Beauty,36793.11,162
+35,Perfume 339,Beauty,3825.9,103
+36,Kurta 211,Fashion,7853.99,84
+37,Moisturizer 421,beauty,20383.98,274
+38,LED Lamp 562,Home,15483.56,135
+39,Wireless Mouse 261,Electronics,40398.09,155
+40,Notebook 717,Books,2111.46,427
+41,LED Lamp 193,Home,35585.75,495
+42,Cookware Set 625,Home,2541.64,153
+43,LED Lamp 131,Home,47608.62,437
+44,Hair Oil 866,Beauty,27550.03,48
+45,Face Wash 923,Beauty,39710.11,62
+46,Wireless Mouse 950,Electronics,39068.9,113
+47,Jeans 943,Fashion,20088.03,351
+48,Notebook 186,Books,29156.96,132
+49,Wireless Mouse 166,Electronics,9966.74,330
+50,Shampoo 194,Beauty,45262.39,424
+51,Bedsheet 143,Home,47118.8,25
+52,Kurta 543,Fashion,41101.1,202
+53,Face Wash 491,Beauty,34191.32,88
+54,LED Lamp 291,Home,13820.59,228
+55,T-Shirt 728,Fashion,30995.91,125
+56,SQL Handbook 610,Books,20657.41,281
+57,Face Wash 189,Beauty,14059.82,70
+58,Shampoo 758,Beauty,44243.16,269
+59,Backpack 921,Fashion,27227.47,9
+60,Sunscreen 467,Beauty,24035.25,400
+61,Perfume 679,Beauty,25168.42,198
+62,LED Lamp 126,Home,16010.99,112
+63,Keyboard 159,electronics,40450.83,241
+64,Yoga Mat 885,Sports,29240.05,119
+65,T-Shirt 353,Fashion,32876.53,136
+66,Running Shoes 157,Sports,38225.08,485
+67,Kurta 966,Fashion,49133.97,198
+68,LED Lamp 280,Home,11902.9,162
+69,Notebook 467,Books,45706.6,14
+70,Notebook 460,Books,47382.18,288
+71,Kurta 292,Fashion,41850.17,414
+72,Hair Oil 416,Beauty,8859.28,19
+73,Wireless Mouse 338,Electronics,30121.97,10
+74,Dumbbell Set 100,Sports,16652.53,314
+75,Jeans 448,Fashion,35874.19,470
+76,Bedsheet 122,Home,7469.83,360
+77,T-Shirt 966,Fashion,26361.11,186
+78,Keyboard 821,Electronics,47100.97,202
+79,Cricket Bat 444,Sports,15157.08,69
+80,Backpack 547,Fashion,39611.94,491
+81,Sunscreen 424,Beauty,8791.71,495
+82,Running Shoes 728,Sports,39369.89,114
+83,Aptitude Book 934,Books,8849.05,157
+84,Notebook 401,Books,6453.68,373
+85,Earbuds 686,electronics,19639.91,394
+86,Cricket Bat 286,Sports,30158.19,471
+87,Football 754,Sports,28319.96,479
+88,Shampoo 439,Beauty,37291.63,121
+89,Wall Clock 271,Home,31844.72,493
+90,Earbuds 786,Electronics,31990.22,453
+91,Cookware Set 111,Home,13333.1,127
+92,Data Science Book 458,Books,12906.23,55
+93,Data Science Book 149,Books,19357.26,375
+94,Shampoo 523,Beauty,24703.79,193
+95,Storage Box 484,Home,5160.29,245
+96,Running Shoes 876,Sports,34388.3,83
+97,Face Wash 918,Beauty,42302.55,150
+98,Keyboard 367,Electronics,47586.94,37
+99,LED Lamp 484,Home,8128.13,38
+100,Cricket Bat 446,Sports,29741.12,314
+101,Sunscreen 131,Beauty,21622.03,334
+102,Kurta 544,Fashion,7938.48,51
+103,LED Lamp 294,Home,20522.07,283
+104,Notebook 653,Books,13335.71,144
+105,LED Lamp 198,Home,2575.81,292
+106,Dumbbell Set 257,Sports,2818.79,1
+107,Face Wash 401,Beauty,41211.48,320
+108,Dumbbell Set 304,Sports,4938.65,105
+109,Backpack 398,Fashion,48854.18,242
+110,Keyboard 903,Electronics,19932.62,250
+111,SQL Handbook 193,Books,-32128.13,198
+112,Sneakers 490,Fashion,18532.14,228
+113,Keyboard 550,Electronics,23305.39,115
+114,Storage Box 163,Home,7640.42,356
+115,Data Science Book 187,Books,33439.24,413
+116,Dumbbell Set 874,Sports,29526.35,283
+117,Smart Watch 938,electronics,26175.86,494
+118,Running Shoes 987,Sports,46823.44,293
+119,Jacket 406,Fashion,4038.86,462
+120,Data Science Book 614,Books,28602.87,264
+121,Running Shoes 735,Sports,7456.64,486
+122,Shampoo 271,Beauty,48610.03,413
+123,Jeans 143,Fashion,21225.41,349
+124,Shampoo 942,Beauty,31397.59,427
+125,Yoga Mat 427,Sports,45548.14,468
+126,Wireless Mouse 497,Electronics,27861.57,282
+127,Wall Clock 632,Home,22961.04,447
+128,Earbuds 738,Electronics,29419.05,400
+129,Face Wash 524,Beauty,7566.15,290
+130,Skipping Rope 876,Sports,48244.1,51
+131,Power Bank 898,Electronics,5138.42,146
+132,Yoga Mat 998,Sports,20602.41,196
+133,Novel 685,Books,30486.21,19
+134,Sneakers 512,Fashion,7277.25,311
+135,Notebook 511,Books,2034.25,455
+136,Chair 343,Home,2558.62,243
+137,Wall Clock 120,Home,16958.52,406
+138,Wall Clock 387,Home,42157.04,439
+139,Notebook 200,Books,48626.58,116
+140,Sneakers 861,Fashion,-22210.22,422
+141,Wall Clock 846,Home,20895.96,330
+142,Bluetooth Speaker 552,Electronics,10647.39,421
+143,Sunscreen 596,Beauty,37997.72,444
+144,Bedsheet 627,Home,39594.37,33
+145,Chair 618,Home,20227.92,399
+146,Skipping Rope 129,Sports,8768.49,448
+147,T-Shirt 355,Fashion,1749.25,25
+148,Chair 303,Home,13770.48,421
+149,Hair Oil 506,Beauty,31805.95,63
+150,Data Science Book 347,Books,18685.09,304
+151,Shampoo 991,Beauty,23780.66,282
+152,Wall Clock 267,Home,41897.92,132
+153,Notebook 192,Books,14323.96,197
+154,Bluetooth Speaker 974,Electronics,28654.68,494
+155,Jeans 762,Fashion,11332.09,105
+156,Chair 519,Home,25711.73,442
+157,Data Science Book 585,Books,45583.62,331
+158,Kurta 920,Fashion,521.34,129
+159,Yoga Mat 829,Sports,48353.52,329
+160,Cookware Set 485,Home,42593.15,235
+161,LED Lamp 577,Home,15176.04,266
+162,Dumbbell Set 698,Sports,5204.37,261
+163,SQL Handbook 674,Books,32401.37,311
+164,Wall Clock 800,Home,5493.42,32
+165,Wall Clock 755,Home,16323.34,141
+166,Chair 828,Home,47613.17,333
+167,LED Lamp 253,Home,25911.95,123
+168,Power Bank 513,Electronics,33059.46,348
+169,Backpack 126,Fashion,32803.49,151
+170,Cookware Set 514,Home,19473.92,18
+171,Running Shoes 685,Sports,40818.13,175
+172,Notebook 327,Books,34346.27,326
+173,Sunscreen 467,Beauty,25414.01,432
+174,Backpack 997,Fashion,27955.58,150
+175,Smart Watch 231,Electronics,37070.85,371
+176,Football 796,Sports,44988.6,335
+177,Bluetooth Speaker 463,Electronics,11243.06,446
+178,Cookware Set 907,Home,44352.49,190
+179,Storage Box 401,Home,23240.66,60
+180,Face Wash 987,Beauty,31755.4,297
+181,Cricket Bat 583,Sports,44481.36,256
+182,Earbuds 490,Electronics,26537.94,211
+183,Bluetooth Speaker 240,Electronics,49617.16,175
+184,Hair Oil 568,Beauty,7245.89,441
+185,Python Guide 897,Books,4131.49,170
+186,Python Guide 420,Books,31760.5,2
+187,Perfume 314,Beauty,38082.54,86
+188,Football 601,Sports,39281.02,399
+189,Bluetooth Speaker 729,Electronics,21741.2,219
+190,Moisturizer 588,Beauty,19226.49,19
+191,Football 848,Sports,18716.76,7
+192,Storage Box 295,Home,993.01,2
+193,Notebook 354,Books,11389.66,449
+194,Wall Clock 232,Home,5224.14,257
+195,Yoga Mat 271,Sports,3356.82,23
+196,Wall Clock 566,Home,-36417.81,305
+197,Yoga Mat 544,Sports,44408.9,68
+198,Cookware Set 467,Home,37529.77,84
+199,Face Wash 333,Beauty,11292.64,67
+200,Backpack 122,Fashion,29524.67,86
+201,Keyboard 828,Electronics,32560.96,19
+202,Sunscreen 361,Beauty,38584.36,319
+203,Power Bank 149,Electronics,33131.3,334
+204,Wireless Mouse 806,Electronics,5876.91,227
+205,Face Wash 660,Beauty,12710.64,359
+206,Jeans 811,Fashion,34317.43,4
+207,Cookware Set 777,Home,5137.89,266
+208,Storage Box 720,Home,35065.24,214
+209,Power Bank 836,Electronics,30922.13,144
+210,Wireless Mouse 609,Electronics,10011.47,102
+211,Storage Box 306,Home,17959.3,209
+212,LED Lamp 140,Home,27451.12,466
+213,Backpack 592,Fashion,16596.12,1
+214,Earbuds 191,Electronics,45352.31,427
+215,Running Shoes 605,Sports,7541.31,46
+216,Cricket Bat 840,Sports,36205.45,463
+217,Chair 336,Home,22890.89,500
+218,Wall Clock 575,Home,2598.0,416
+219,T-Shirt 972,Fashion,14598.3,410
+220,SQL Handbook 536,Books,36952.16,48
+221,Wireless Mouse 972,Electronics,7004.88,331
+222,Sneakers 466,Fashion,44735.93,489
+223,Yoga Mat 999,Sports,36679.09,190
+224,LED Lamp 216,Home,20097.8,492
+225,Perfume 955,Beauty,19346.2,435
+226,Moisturizer 764,Beauty,44316.58,85
+227,Bluetooth Speaker 812,Electronics,36346.91,482
+228,T-Shirt 526,Fashion,45569.22,247
+229,Running Shoes 548,Sports,9143.9,194
+230,Storage Box 129,Home,43141.53,450
+231,Python Guide 594,Books,46026.86,57
+232,Moisturizer 147,Beauty,3259.47,335
+233,Bedsheet 821,Home,43428.78,268
+234,Aptitude Book 841,Books,28293.11,500
+235,SQL Handbook 631,Books,26201.85,358
+236,Cricket Bat 543,Sports,33118.49,127
+237,Perfume 779,beauty,33846.15,197
+238,Kurta 727,Fashion,2821.85,329
+239,Kurta 969,Fashion,23516.52,253
+240,T-Shirt 869,Fashion,24632.23,123
+241,Wall Clock 151,Home,25394.77,281
+242,Novel 512,books,40872.45,40
+243,Moisturizer 920,Beauty,28693.44,45
+244,Moisturizer 423,Beauty,6022.47,254
+245,Notebook 118,Books,5220.9,211
+246,Power Bank 662,Electronics,107.47,46
+247,Skipping Rope 752,Sports,15298.44,260
+248,Football 770,Sports,33605.57,486
+249,Wall Clock 945,Home,2807.33,114
+250,Perfume 673,Beauty,38393.08,307
+251,Sunscreen 772,Beauty,18227.4,231
+252,Wireless Mouse 877,Electronics,32978.62,1
+253,Wall Clock 949,Home,31718.69,409
+254,Storage Box 634,Home,18756.13,54
+255,Bluetooth Speaker 604,Electronics,7107.41,367
+256,Notebook 519,Books,5436.38,312
+257,Jeans 223,Fashion,46516.79,201
+258,Jacket 944,Fashion,39091.88,366
+259,Bedsheet 875,Home,20781.07,474
+260,Notebook 702,Books,6247.64,456
+261,Moisturizer 774,Beauty,29505.88,258
+262,Jacket 104,Fashion,26564.18,24
+263,Dumbbell Set 958,Sports,29296.52,473
+264,Football 808,Sports,28968.86,374
+265,T-Shirt 496,Fashion,32909.34,310
+266,Storage Box 493,Home,20990.37,311
+267,Python Guide 380,Books,19952.71,175
+268,Cookware Set 924,Home,6754.25,211
+269,Running Shoes 866,Sports,25662.5,431
+270,Aptitude Book 981,Books,15763.15,377
+271,Running Shoes 322,Sports,10123.37,319
+272,SQL Handbook 803,Books,17329.15,344
+273,Backpack 765,Fashion,48760.46,91
+274,Skipping Rope 810,Sports,31879.18,363
+275,Keyboard 675,Electronics,24069.46,292
+276,Notebook 527,Books,33743.75,457
+277,Yoga Mat 998,Sports,42379.32,413
+278,Power Bank 209,Electronics,1360.08,74
+279,Earbuds 157,Electronics,10074.13,384
+280,Sneakers 799,Fashion,12601.99,429
+281,Earbuds 903,Electronics,14826.51,385
+282,Cricket Bat 467,Sports,40718.91,52
+283,Running Shoes 857,Sports,28137.06,114
+284,Notebook 674,Books,19504.44,261
+285,SQL Handbook 809,Books,33257.23,474
+286,Moisturizer 526,Beauty,47838.43,499
+287,SQL Handbook 665,Books,2783.73,380
+288,LED Lamp 735,Home,43454.61,440
+289,Shampoo 748,Beauty,35259.99,331
+290,Storage Box 659,Home,36947.66,100
+291,Python Guide 401,Books,22494.86,349
+292,Bluetooth Speaker 277,Electronics,36779.47,61
+293,Face Wash 538,Beauty,14026.7,135
+294,Jeans 698,Fashion,42315.11,2
+295,Cookware Set 826,Home,-46879.97,20
+296,Sneakers 711,Fashion,2636.69,477
+297,Aptitude Book 963,books,33127.32,251
+298,Skipping Rope 466,Sports,3735.75,362
+299,Storage Box 325,Home,47852.69,266
+300,Power Bank 263,Electronics,20853.97,274
+301,Face Wash 457,Beauty,-11136.78,109
+302,SQL Handbook 439,Books,18102.81,111
+303,Skipping Rope 586,Sports,49830.89,421
+304,Data Science Book 217,books,33479.03,228
+305,Backpack 728,Fashion,45937.5,124
+306,Earbuds 428,Electronics,19129.49,407
+307,Smart Watch 362,Electronics,27056.84,144
+308,Power Bank 941,Electronics,38546.67,263
+309,Dumbbell Set 598,sports,2287.2,459
+310,Python Guide 428,Books,25742.35,485
+311,Bluetooth Speaker 891,Electronics,26943.94,3
+312,Data Science Book 315,Books,33548.72,396
+313,Backpack 534,Fashion,41798.69,105
+314,Running Shoes 999,Sports,48812.57,396
+315,Sunscreen 936,Beauty,46992.58,382
+316,Python Guide 124,Books,23014.34,169
+317,Wireless Mouse 175,Electronics,2806.98,406
+318,Storage Box 172,Home,28789.62,116
+319,Cookware Set 497,Home,22610.17,207
+320,Perfume 117,Beauty,19535.14,60
+321,Cricket Bat 756,Sports,36041.26,32
+322,Aptitude Book 146,Books,35073.01,37
+323,Storage Box 208,Home,14561.85,351
+324,Storage Box 188,Home,14146.72,474
+325,Moisturizer 504,Beauty,-41122.91,15
+326,Shampoo 646,Beauty,11070.3,382
+327,Hair Oil 402,Beauty,48009.7,73
+328,Chair 914,Home,43369.23,331
+329,Bedsheet 666,Home,43749.87,72
+330,Wireless Mouse 105,Electronics,28677.66,201
+331,Skipping Rope 187,Sports,15303.09,383
+332,Notebook 452,Books,10664.67,463
+333,Aptitude Book 245,Books,8130.62,113
+334,Yoga Mat 298,Sports,5818.66,343
+335,Cricket Bat 971,sports,37575.99,281
+336,Sunscreen 662,Beauty,3748.91,343
+337,Keyboard 200,Electronics,9950.14,297
+338,Perfume 465,Beauty,6496.94,335
+339,T-Shirt 391,Fashion,31012.84,460
+340,Sneakers 597,Fashion,22586.23,315
+341,SQL Handbook 810,books,29249.08,289
+342,Yoga Mat 927,Sports,15884.02,219
+343,T-Shirt 420,Fashion,12383.14,113
+344,Notebook 756,Books,21861.59,430
+345,LED Lamp 795,Home,36674.34,449
+346,Moisturizer 556,Beauty,18000.21,156
+347,Hair Oil 211,beauty,8869.93,310
+348,Keyboard 979,Electronics,41338.54,456
+349,Football 369,Sports,36702.88,320
+350,Earbuds 177,Electronics,44615.05,434
+351,Running Shoes 131,Sports,40649.86,296
+352,Hair Oil 317,Beauty,45323.55,282
+353,Storage Box 652,Home,23656.99,396
+354,Sneakers 501,Fashion,11242.0,395
+355,Running Shoes 977,Sports,14619.86,237
+356,Skipping Rope 192,Sports,19898.58,257
+357,Earbuds 344,Electronics,42413.29,412
+358,Running Shoes 269,Sports,37883.58,71
+359,Shampoo 283,Beauty,28360.23,289
+360,Python Guide 853,Books,36626.02,480
+361,Bedsheet 324,Home,38096.47,118
+362,Keyboard 478,Electronics,11776.53,342
+363,Kurta 910,Fashion,18125.44,240
+364,Face Wash 140,Beauty,49030.43,165
+365,Earbuds 633,Electronics,31713.99,140
+366,SQL Handbook 692,Books,27262.07,89
+367,Sunscreen 487,Beauty,18327.31,334
+368,Power Bank 357,Electronics,18877.81,464
+369,Kurta 515,Fashion,17708.61,444
+370,Cookware Set 911,Home,24156.29,309
+371,Power Bank 242,Electronics,22049.95,117
+372,Power Bank 758,Electronics,14111.39,76
+373,Jeans 470,Fashion,30139.81,418
+374,Earbuds 335,Electronics,20788.22,169
+375,Data Science Book 593,Books,33792.95,245
+376,Kurta 265,Fashion,32397.24,210
+377,Bluetooth Speaker 144,Electronics,6480.47,303
+378,Jeans 744,Fashion,25679.88,456
+379,Football 157,Sports,8399.43,472
+380,Kurta 515,Fashion,30006.94,288
+381,Data Science Book 999,books,36004.41,338
+382,Bedsheet 321,Home,22514.25,241
+383,Shampoo 324,Beauty,41534.14,307
+384,Kurta 940,Fashion,38396.76,319
+385,Aptitude Book 370,Books,8468.31,351
+386,Cookware Set 710,Home,29569.74,117
+387,Moisturizer 235,Beauty,5516.65,103
+388,Skipping Rope 800,Sports,21046.77,76
+389,Cricket Bat 281,Sports,23844.87,314
+390,Cricket Bat 998,Sports,39214.02,257
+391,Wireless Mouse 593,Electronics,33002.69,461
+392,Skipping Rope 947,Sports,158.89,480
+393,Notebook 541,Books,26149.01,189
+394,Earbuds 642,Electronics,21503.92,480
+395,Moisturizer 458,Beauty,29492.5,379
+396,Aptitude Book 200,Books,21330.92,130
+397,Shampoo 979,Beauty,4281.5,306
+398,Dumbbell Set 363,sports,9531.15,363
+399,Data Science Book 691,Books,26173.78,266
+400,Smart Watch 770,Electronics,10349.39,411
+401,Cookware Set 470,Home,5417.5,218
+402,Aptitude Book 359,Books,13138.01,274
+403,Hair Oil 474,Beauty,30631.85,348
+404,Shampoo 523,Beauty,27649.04,285
+405,Shampoo 479,Beauty,27997.78,247
+406,Wall Clock 691,Home,17282.38,361
+407,Sunscreen 241,Beauty,42763.45,337
+408,Earbuds 335,Electronics,22384.08,358
+409,T-Shirt 319,Fashion,25465.34,402
+410,Storage Box 728,Home,34882.16,361
+411,Bluetooth Speaker 498,Electronics,48231.06,2
+412,Bluetooth Speaker 582,Electronics,46299.5,222
+413,Wireless Mouse 369,Electronics,11165.34,40
+414,Cricket Bat 841,Sports,19276.87,205
+415,Running Shoes 633,Sports,14393.81,493
+416,Cricket Bat 892,Sports,41028.41,327
+417,Moisturizer 110,Beauty,10164.19,336
+418,Yoga Mat 299,Sports,1776.11,306
+419,Skipping Rope 815,Sports,11659.38,86
+420,Data Science Book 468,Books,12037.91,0
+421,T-Shirt 382,Fashion,39004.68,180
+422,Novel 515,Books,29344.4,265
+423,Earbuds 820,Electronics,3523.0,46
+424,Yoga Mat 843,Sports,-41504.26,468
+425,Yoga Mat 455,Sports,48167.05,141
+426,Kurta 299,Fashion,22791.47,206
+427,Cricket Bat 367,Sports,8833.24,259
+428,Power Bank 174,Electronics,25207.14,174
+429,Power Bank 363,Electronics,43817.04,416
+430,Yoga Mat 810,Sports,22193.16,193
+431,Dumbbell Set 888,Sports,12238.34,173
+432,Sunscreen 571,Beauty,44835.54,441
+433,Smart Watch 219,Electronics,12964.21,195
+434,Python Guide 793,Books,35087.69,409
+435,Cookware Set 461,Home,25872.56,4
+436,SQL Handbook 354,Books,14434.75,204
+437,Notebook 940,Books,17164.44,283
+438,Jacket 421,Fashion,17740.54,457
+439,Yoga Mat 287,Sports,47360.19,349
+440,Jacket 854,Fashion,10062.36,376
+441,Sneakers 311,Fashion,11536.46,427
+442,Kurta 464,Fashion,7883.18,54
+443,Wireless Mouse 792,Electronics,47792.41,252
+444,Cricket Bat 882,Sports,42867.76,490
+445,Smart Watch 480,Electronics,31070.31,252
+446,Yoga Mat 602,Sports,9224.31,391
+447,Yoga Mat 507,Sports,11181.43,295
+448,T-Shirt 638,Fashion,39982.57,244
+449,Cricket Bat 614,Sports,17428.72,440
+450,Python Guide 568,Books,48826.71,357
+451,Dumbbell Set 423,Sports,34490.61,6
+452,Python Guide 488,Books,29091.31,166
+453,Storage Box 982,Home,13058.07,280
+454,LED Lamp 375,Home,23619.13,313
+455,Wall Clock 288,Home,24987.62,107
+456,Sunscreen 870,Beauty,18677.25,437
+457,Perfume 561,Beauty,9075.47,67
+458,Running Shoes 334,Sports,40727.11,369
+459,LED Lamp 668,Home,21666.72,195
+460,Jeans 919,Fashion,47960.48,76
+461,Face Wash 280,Beauty,21132.88,68
+462,Aptitude Book 646,Books,36054.96,402
+463,Perfume 356,Beauty,28149.71,290
+464,Smart Watch 201,Electronics,34557.1,30
+465,Sneakers 587,Fashion,41963.69,49
+466,Sunscreen 442,Beauty,13061.48,184
+467,Skipping Rope 929,Sports,12958.97,10
+468,Face Wash 459,Beauty,-43380.69,493
+469,Football 690,Sports,28836.13,332
+470,Football 899,Sports,14300.98,166
+471,Aptitude Book 599,Books,38758.74,228
+472,Smart Watch 728,Electronics,14396.53,323
+473,Jeans 755,Fashion,40404.09,172
+474,Sunscreen 727,Beauty,28623.71,434
+475,Wireless Mouse 265,Electronics,17245.91,160
+476,Chair 398,Home,35549.63,309
+477,Novel 377,Books,44394.82,399
+478,Chair 701,Home,26093.69,230
+479,Shampoo 288,Beauty,42724.17,64
+480,Python Guide 777,Books,12656.19,380
+481,Notebook 181,Books,10606.52,203
+482,Wireless Mouse 165,Electronics,46845.0,242
+483,Cricket Bat 126,Sports,38568.59,268
+484,Wireless Mouse 368,Electronics,30942.3,43
+485,Novel 416,Books,11543.86,377
+486,Cookware Set 741,Home,6406.94,269
+487,T-Shirt 135,Fashion,33210.1,440
+488,Cookware Set 578,Home,48750.58,276
+489,Storage Box 555,Home,6841.23,485
+490,Aptitude Book 281,Books,29581.46,233
+491,Notebook 751,Books,43875.96,222
+492,Running Shoes 754,Sports,-26734.83,465
+493,Cookware Set 652,Home,11432.71,45
+494,Perfume 474,Beauty,20667.97,79
+495,Bedsheet 100,Home,26212.48,388
+496,Sneakers 393,Fashion,23511.98,4
+497,Novel 873,Books,23904.65,4
+498,Perfume 711,Beauty,11636.65,3
+499,Yoga Mat 293,Sports,20644.62,287
+500,Moisturizer 355,beauty,8246.15,377
